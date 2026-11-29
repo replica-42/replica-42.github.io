@@ -1,7 +1,7 @@
 author = "replica42"
 baseURL = "https://replica-42.github.io"
-defaultContentLanguage = "cn"
-locale = "zh-CN"
+defaultContentLanguage = "zh-cn"
+languageCode = "zh-CN"
 title = "幻想图书馆"
 copyright = "replica42"
 hasCJKLanguage = true
